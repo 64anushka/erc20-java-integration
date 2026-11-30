@@ -1,0 +1,13 @@
+spring:
+  config:
+    # Loads KEY=VALUE pairs from a local .env file (if present); real OS env vars still work too
+    import: optional:file:.env[.properties]
+
+server:
+  port: 8080
+
+web3:
+  rpc-url: ${RPC_URL}
+  chain-id: ${CHAIN_ID:1}
+  private-key: ${PRIVATE_KEY}
+  erc20-contract-address: ${ERC20_CONTRACT_ADDRESS}
